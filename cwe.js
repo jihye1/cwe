@@ -5,6 +5,14 @@ function foo () {
     a = 1234;
 }
 
+function goo() {
+    
+        return;
+
+        var bar = 1;
+        console.log(bar);
+}
+
 function CWE_129(x) { // ARRAY_INDEX_NEGATIVE
     var arr = [1, 2, 3];
     if (x < 0) {
